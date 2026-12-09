@@ -1,0 +1,119 @@
+$date
+	Wed Dec  9 15:58:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module instruction_decoder_tb $end
+$var wire 1 ! valid $end
+$var wire 5 " rs2 [4:0] $end
+$var wire 5 # rs1 [4:0] $end
+$var wire 1 $ reg_write $end
+$var wire 5 % rd [4:0] $end
+$var wire 3 & alu_ctrl [2:0] $end
+$var reg 32 ' instruction [31:0] $end
+$scope module uut $end
+$var wire 32 ( instruction [31:0] $end
+$var wire 7 ) opcode [6:0] $end
+$var wire 7 * funct7 [6:0] $end
+$var wire 3 + funct3 [2:0] $end
+$var reg 3 , alu_ctrl [2:0] $end
+$var reg 5 - rd [4:0] $end
+$var reg 1 $ reg_write $end
+$var reg 5 . rs1 [4:0] $end
+$var reg 5 / rs2 [4:0] $end
+$var reg 1 ! valid $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b10 /
+b1 .
+b11 -
+b0 ,
+b0 +
+b0 *
+b110011 )
+b1000001000000110110011 (
+b1000001000000110110011 '
+b0 &
+b11 %
+1$
+b1 #
+b10 "
+1!
+$end
+#10000
+b1 &
+b1 ,
+1!
+1$
+b100 %
+b100 -
+b100000 *
+b1000000001000001000001000110011 '
+b1000000001000001000001000110011 (
+#20000
+1!
+1$
+b10 &
+b10 ,
+b101 %
+b101 -
+b111 +
+b0 *
+b1000001111001010110011 '
+b1000001111001010110011 (
+#30000
+1!
+1$
+b11 &
+b11 ,
+b110 %
+b110 -
+b110 +
+b1000001110001100110011 '
+b1000001110001100110011 (
+#40000
+1!
+1$
+b100 &
+b100 ,
+b111 %
+b111 -
+b100 +
+b1000001100001110110011 '
+b1000001100001110110011 (
+#50000
+1!
+1$
+b101 &
+b101 ,
+b1000 %
+b1000 -
+b10 +
+b1000001010010000110011 '
+b1000001010010000110011 (
+#60000
+0!
+0$
+b0 &
+b0 ,
+b0 %
+b0 -
+b0 "
+b0 /
+b0 #
+b0 .
+b0 )
+b0 +
+b0 '
+b0 (
+#70000

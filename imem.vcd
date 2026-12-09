@@ -1,0 +1,52 @@
+$date
+	Wed Dec  9 16:27:43 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module instruction_memory_tb $end
+$var wire 32 ! instruction [31:0] $end
+$var reg 32 " pc [31:0] $end
+$scope module uut $end
+$var wire 32 # pc [31:0] $end
+$var wire 32 $ instruction [31:0] $end
+$var integer 32 % i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b10000 %
+b101000000000000010010011 $
+b0 #
+b0 "
+b101000000000000010010011 !
+$end
+#10000
+b10100000000000100010011 !
+b10100000000000100010011 $
+b100 "
+b100 #
+#20000
+b1000001000000110110011 !
+b1000001000000110110011 $
+b1000 "
+b1000 #
+#30000
+b10011 !
+b10011 $
+b1100 "
+b1100 #
+#40000
+b10000 "
+b10000 #
+#50000
+b1000000 "
+b1000000 #
+#60000

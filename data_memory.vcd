@@ -1,0 +1,83 @@
+$date
+	Wed Dec  9 16:51:01 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module data_memory_tb $end
+$var wire 32 ! read_data [31:0] $end
+$var reg 32 " address [31:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ mem_read $end
+$var reg 1 % mem_write $end
+$var reg 32 & write_data [31:0] $end
+$scope module uut $end
+$var wire 32 ' address [31:0] $end
+$var wire 1 # clk $end
+$var wire 1 $ mem_read $end
+$var wire 1 % mem_write $end
+$var wire 32 ( write_data [31:0] $end
+$var reg 32 ) read_data [31:0] $end
+$var integer 32 * i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b100000000 *
+b0 )
+b0 (
+b0 '
+b0 &
+0%
+0$
+0#
+b0 "
+b0 !
+$end
+#2000
+1%
+b11001 &
+b11001 (
+b100 "
+b100 '
+#5000
+1#
+#10000
+0#
+#12000
+b11001 !
+b11001 )
+1$
+0%
+#14000
+b0 !
+b0 )
+1%
+b110010 &
+b110010 (
+b1000 "
+b1000 '
+0$
+#15000
+1#
+#20000
+0#
+#24000
+b110010 !
+b110010 )
+1$
+0%
+#25000
+1#
+#26000
+b0 !
+b0 )
+0$
+#28000

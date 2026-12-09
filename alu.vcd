@@ -1,0 +1,69 @@
+$date
+	Wed Dec  9 00:15:33 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module alu_tb $end
+$var wire 1 ! zero $end
+$var wire 32 " result [31:0] $end
+$var reg 32 # a [31:0] $end
+$var reg 3 $ alu_ctrl [2:0] $end
+$var reg 32 % b [31:0] $end
+$scope module uut $end
+$var wire 32 & a [31:0] $end
+$var wire 3 ' alu_ctrl [2:0] $end
+$var wire 32 ( b [31:0] $end
+$var wire 1 ! zero $end
+$var reg 32 ) result [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1111 )
+b101 (
+b0 '
+b1010 &
+b101 %
+b0 $
+b1010 #
+b1111 "
+0!
+$end
+#10000
+b101 "
+b101 )
+b1 $
+b1 '
+#20000
+1!
+b0 "
+b0 )
+b10 $
+b10 '
+#30000
+0!
+b1111 "
+b1111 )
+b11 $
+b11 '
+#40000
+b100 $
+b100 '
+#50000
+b1 "
+b1 )
+b101 $
+b101 '
+b11 %
+b11 (
+b11111111111111111111111111111011 #
+b11111111111111111111111111111011 &
+#60000

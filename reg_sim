@@ -1,0 +1,169 @@
+#! /ucrt64/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\msys64\ucrt64\lib\ivl\system.vpi";
+:vpi_module "C:\msys64\ucrt64\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\msys64\ucrt64\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\msys64\ucrt64\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\msys64\ucrt64\lib\ivl\va_math.vpi";
+:vpi_module "C:\msys64\ucrt64\lib\ivl\v2009.vpi";
+S_000001eab162c730 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_000001eab162dba0 .scope module, "register_file_tb" "register_file_tb" 3 4;
+ .timescale -9 -12;
+v000001eab168f870_0 .var "clk", 0 0;
+v000001eab168ff50_0 .var "read_addr1", 4 0;
+v000001eab168f550_0 .var "read_addr2", 4 0;
+v000001eab1690db0_0 .net "read_data1", 31 0, L_000001eab1690310;  1 drivers
+v000001eab16906d0_0 .net "read_data2", 31 0, L_000001eab1690e50;  1 drivers
+v000001eab168f7d0_0 .var "write_addr", 4 0;
+v000001eab168f410_0 .var "write_data", 31 0;
+v000001eab168fff0_0 .var "write_enable", 0 0;
+S_000001eab162dd30 .scope module, "uut" "register_file" 3 19, 4 2 0, S_000001eab162dba0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 5 "read_addr1";
+    .port_info 2 /OUTPUT 32 "read_data1";
+    .port_info 3 /INPUT 5 "read_addr2";
+    .port_info 4 /OUTPUT 32 "read_data2";
+    .port_info 5 /INPUT 1 "write_enable";
+    .port_info 6 /INPUT 5 "write_addr";
+    .port_info 7 /INPUT 32 "write_data";
+L_000001eab1990088 .functor BUFT 1, C4<00000>, C4<0>, C4<0>, C4<0>;
+v000001eab162ada0_0 .net/2u *"_ivl_0", 4 0, L_000001eab1990088;  1 drivers
+L_000001eab1990118 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001eab162b660_0 .net *"_ivl_11", 1 0, L_000001eab1990118;  1 drivers
+L_000001eab1990160 .functor BUFT 1, C4<00000>, C4<0>, C4<0>, C4<0>;
+v000001eab162b8e0_0 .net/2u *"_ivl_14", 4 0, L_000001eab1990160;  1 drivers
+v000001eab162ab20_0 .net *"_ivl_16", 0 0, L_000001eab168feb0;  1 drivers
+L_000001eab19901a8 .functor BUFT 1, C4<00000000000000000000000000000000>, C4<0>, C4<0>, C4<0>;
+v000001eab162b5c0_0 .net/2u *"_ivl_18", 31 0, L_000001eab19901a8;  1 drivers
+v000001eab162b980_0 .net *"_ivl_2", 0 0, L_000001eab168f4b0;  1 drivers
+v000001eab162b700_0 .net *"_ivl_20", 31 0, L_000001eab16901d0;  1 drivers
+v000001eab162b520_0 .net *"_ivl_22", 6 0, L_000001eab168f190;  1 drivers
+L_000001eab19901f0 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v000001eab162b840_0 .net *"_ivl_25", 1 0, L_000001eab19901f0;  1 drivers
+L_000001eab19900d0 .functor BUFT 1, C4<00000000000000000000000000000000>, C4<0>, C4<0>, C4<0>;
+v000001eab162ae40_0 .net/2u *"_ivl_4", 31 0, L_000001eab19900d0;  1 drivers
+v000001eab162b020_0 .net *"_ivl_6", 31 0, L_000001eab168f0f0;  1 drivers
+v000001eab162b7a0_0 .net *"_ivl_8", 6 0, L_000001eab1690950;  1 drivers
+v000001eab162abc0_0 .net "clk", 0 0, v000001eab168f870_0;  1 drivers
+v000001eab162aee0_0 .net "read_addr1", 4 0, v000001eab168ff50_0;  1 drivers
+v000001eab162b0c0_0 .net "read_addr2", 4 0, v000001eab168f550_0;  1 drivers
+v000001eab162b2a0_0 .net "read_data1", 31 0, L_000001eab1690310;  alias, 1 drivers
+v000001eab162b480_0 .net "read_data2", 31 0, L_000001eab1690e50;  alias, 1 drivers
+v000001eab162b200 .array "registers", 31 0, 31 0;
+v000001eab162b340_0 .net "write_addr", 4 0, v000001eab168f7d0_0;  1 drivers
+v000001eab168f050_0 .net "write_data", 31 0, v000001eab168f410_0;  1 drivers
+v000001eab168fcd0_0 .net "write_enable", 0 0, v000001eab168fff0_0;  1 drivers
+E_000001eab1629b70 .event posedge, v000001eab162abc0_0;
+L_000001eab168f4b0 .cmp/eq 5, v000001eab168ff50_0, L_000001eab1990088;
+L_000001eab168f0f0 .array/port v000001eab162b200, L_000001eab1690950;
+L_000001eab1690950 .concat [ 5 2 0 0], v000001eab168ff50_0, L_000001eab1990118;
+L_000001eab1690310 .functor MUXZ 32, L_000001eab168f0f0, L_000001eab19900d0, L_000001eab168f4b0, C4<>;
+L_000001eab168feb0 .cmp/eq 5, v000001eab168f550_0, L_000001eab1990160;
+L_000001eab16901d0 .array/port v000001eab162b200, L_000001eab168f190;
+L_000001eab168f190 .concat [ 5 2 0 0], v000001eab168f550_0, L_000001eab19901f0;
+L_000001eab1690e50 .functor MUXZ 32, L_000001eab16901d0, L_000001eab19901a8, L_000001eab168feb0, C4<>;
+    .scope S_000001eab162dd30;
+T_0 ;
+    %wait E_000001eab1629b70;
+    %load/vec4 v000001eab168fcd0_0;
+    %flag_set/vec4 9;
+    %flag_get/vec4 9;
+    %jmp/0 T_0.2, 9;
+    %load/vec4 v000001eab162b340_0;
+    %pushi/vec4 0, 0, 5;
+    %cmp/ne;
+    %flag_get/vec4 4;
+    %and;
+T_0.2;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %load/vec4 v000001eab168f050_0;
+    %load/vec4 v000001eab162b340_0;
+    %pad/u 7;
+    %ix/vec4 3;
+    %ix/load 4, 0, 0; Constant delay
+    %assign/vec4/a/d v000001eab162b200, 0, 4;
+T_0.0 ;
+    %jmp T_0;
+    .thread T_0;
+    .scope S_000001eab162dba0;
+T_1 ;
+    %delay 5000, 0;
+    %load/vec4 v000001eab168f870_0;
+    %inv;
+    %store/vec4 v000001eab168f870_0, 0, 1;
+    %jmp T_1;
+    .thread T_1;
+    .scope S_000001eab162dba0;
+T_2 ;
+    %vpi_call/w 3 35 "$dumpfile", "register_file.vcd" {0 0 0};
+    %vpi_call/w 3 36 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001eab162dba0 {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001eab168f870_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001eab168fff0_0, 0, 1;
+    %pushi/vec4 0, 0, 5;
+    %store/vec4 v000001eab168f7d0_0, 0, 5;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v000001eab168f410_0, 0, 32;
+    %pushi/vec4 0, 0, 5;
+    %store/vec4 v000001eab168ff50_0, 0, 5;
+    %pushi/vec4 0, 0, 5;
+    %store/vec4 v000001eab168f550_0, 0, 5;
+    %delay 2000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001eab168fff0_0, 0, 1;
+    %pushi/vec4 1, 0, 5;
+    %store/vec4 v000001eab168f7d0_0, 0, 5;
+    %pushi/vec4 10, 0, 32;
+    %store/vec4 v000001eab168f410_0, 0, 32;
+    %wait E_000001eab1629b70;
+    %delay 1000, 0;
+    %pushi/vec4 2, 0, 5;
+    %store/vec4 v000001eab168f7d0_0, 0, 5;
+    %pushi/vec4 5, 0, 32;
+    %store/vec4 v000001eab168f410_0, 0, 32;
+    %wait E_000001eab1629b70;
+    %delay 1000, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001eab168fff0_0, 0, 1;
+    %pushi/vec4 1, 0, 5;
+    %store/vec4 v000001eab168ff50_0, 0, 5;
+    %pushi/vec4 2, 0, 5;
+    %store/vec4 v000001eab168f550_0, 0, 5;
+    %delay 1000, 0;
+    %vpi_call/w 3 67 "$display", "x1 = %0d", v000001eab1690db0_0 {0 0 0};
+    %vpi_call/w 3 68 "$display", "x2 = %0d", v000001eab16906d0_0 {0 0 0};
+    %pushi/vec4 0, 0, 5;
+    %store/vec4 v000001eab168ff50_0, 0, 5;
+    %delay 1000, 0;
+    %vpi_call/w 3 74 "$display", "x0 = %0d", v000001eab1690db0_0 {0 0 0};
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001eab168fff0_0, 0, 1;
+    %pushi/vec4 0, 0, 5;
+    %store/vec4 v000001eab168f7d0_0, 0, 5;
+    %pushi/vec4 99, 0, 32;
+    %store/vec4 v000001eab168f410_0, 0, 32;
+    %wait E_000001eab1629b70;
+    %delay 1000, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001eab168fff0_0, 0, 1;
+    %pushi/vec4 0, 0, 5;
+    %store/vec4 v000001eab168ff50_0, 0, 5;
+    %delay 1000, 0;
+    %vpi_call/w 3 87 "$display", "x0 after attempted write = %0d", v000001eab1690db0_0 {0 0 0};
+    %vpi_call/w 3 89 "$display", "Register file simulation completed." {0 0 0};
+    %vpi_call/w 3 91 "$finish" {0 0 0};
+    %end;
+    .thread T_2;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "register_file_tb.v";
+    "register_file.v";
